@@ -4,9 +4,9 @@
   "main": "index.js",
   "scripts": {
     "swagger": "ts-node src/swagger.ts",
-    "dev": "npm run swagger && ts-node-dev --respawn --transpile-only --poll --ignore-watch dist --ignore-watch uploads --ignore-watch swagger_output.json src/server.ts",
-    "start": "node ./dist/server.js",
-    "build": "npm run swagger && tsc",
+    "dev": "node init && npm run swagger && ts-node-dev --respawn --transpile-only --poll --ignore-watch dist --ignore-watch uploads --ignore-watch swagger_output.json src/server.ts",
+    "start": "node init && node ./dist/server.js",
+    "build": "node init && npm run swagger && tsc",
     "lint": "eslint src/**/*.ts",
     "lint:fix": "eslint src/**/*.ts --fix",
     "test": "echo \"Error: no test specified\" && exit 1",
